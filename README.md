@@ -9,7 +9,7 @@ The article is also available as an [arXiv preprint](https://arxiv.org/abs/2604.
 
 * 14 April 2026 - [arXiv preprint version 1](https://arxiv.org/abs/2604.10995v1) - results generated using the version of this repo tagged `v1.0`.
 * 29 October 2026 - [arXiv preprint version 2](https://arxiv.org/abs/2604.10995v2) - results generated using the version of this repo tagged `v1.1`.
-* 17 December 2026 - [accepted version](https://dx.doi.org/10.1007/s11538-026-01824-y).
+* 17 December 2026 - [accepted version](https://dx.doi.org/10.1007/s11538-026-01824-y) - repo released as a [Zenodo archive](https://doi.org/10.5281/zenodo.25308527).
 
 All analyses were run in MATALB R2022b.
 
